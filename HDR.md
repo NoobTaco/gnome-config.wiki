@@ -1,6 +1,6 @@
 This is my documentation for getting HDR to work
 
-### Steam/Hero Proton
+## Steam/Hero Proton
 
 With Mangohud enabled - HDR
 ```
@@ -19,7 +19,7 @@ If that does not work (i.e. Battlenet launcher for first log in)
 mangohud  %command%
 ```
 
-### MPV
+## MPV
 
 Option 1 - Sort of working
 ```
