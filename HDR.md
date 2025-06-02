@@ -18,7 +18,10 @@ If that does not work (i.e. Battlenet launcher for first log in)
 ```
 mangohud  %command%
 ```
-
+Added a stub implementation for amdxc64.dll to enable FSR4 Use FSR4_UPGRADE=1 to upgrade FSR3.1 games to FSR4
+```
+FSR4_UPGRADE=1
+```
 ## MPV
 
 Option 1 - Sort of working
